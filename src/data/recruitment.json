@@ -1,0 +1,511 @@
+{
+  "aboutDataSorcerers": {
+    "title": "About Data Sorcerers",
+    "description": "Data Sorcerers is an organization that prepares digital talent for the Artificial Intelligence World by developing project-based and open-source initiatives. Bridging students with professionals, practitioners, academics, and across specializations to enhance the collaborative ecosystem.",
+    "mission": {
+      "title": "Mission",
+      "content": "Data Sorcerers aims to provide in-depth and accessible AI education that goes beyond the basics. Leveraging our collective experience and expertise, we are committed to creating a learning environment that bridges the gap between academia and industry. We focus on preparing our participants for the demands of the job market, ensuring they are not only knowledgeable but also practical and ready to make an impact from day one."
+    },
+    "vision": {
+      "title": "Vision",
+      "content": "We envision a future where AI is not just a tool, but a catalyst for positive change across industries. Through Data Sorcerers, we aim to equip the next generation of AI professionals with the skills, knowledge, and mindset needed to excel in the workplace and contribute to solving real-world challenges."
+    },
+    "events": [
+      "Sorcery Gathering",
+      "Sorcery Talks",
+      "Sorcery AI Mentorship",
+      "Exclusive Class",
+      "Tech Camp",
+      "Nusantara AI Conference",
+      "Tableau Workshop on Campus",
+      "NVIDIA Certification",
+      "Open-Source Project",
+      "Informatalks DS x UNU",
+      "Sorcery Exchange Student",
+      "General Assembly",
+      "Emergency Meeting",
+      "Council Meeting",
+      "Weekly Meeting",
+      "Codemage & Sociomage",
+      "Koding Kerja Nyata (soon)",
+      "Teaching Factory (soon)"
+    ],
+    "projects": [
+      "Arutala Aksara",
+      "StyloMate",
+      "Decentralize Agriculture Business Ecosystem (DABE)",
+      "Sabdarana",
+      "Widya Coin (WDC)",
+      "AI Academy",
+      "Data Sorcerers Official Website",
+      "Bina Bumi"
+    ]
+  },
+  "divisions": {
+    "codemage": {
+      "title": "CODEMAGE (Code Magicians of Data Sorcerers)",
+      "description": "CODEMAGE adalah divisi teknis inti Data Sorcerers yang berfokus pada pengembangan, riset, dan implementasi teknologi berbasis Artificial Intelligence, Data, dan Sistem Komputasi Modern. CODEMAGE menjadi engineer's guild yang menghidupkan berbagai proyek inovatif, open-source, serta penelitian akademik dan industri.",
+      "mainRoles": [
+        "Mengembangkan produk, riset, dan solusi AI di berbagai domain.",
+        "Menjadi pusat pengembangan kompetensi teknis anggota Data Sorcerers.",
+        "Menghasilkan open-source projects dan scientific papers.",
+        "Menjadi wadah eksperimen dan prototyping ide-ide teknologi."
+      ],
+      "motto": "CODEMAGE ibarat laboratorium sihir teknologi, tempat para \"penyihir data\" memformulasikan mantra (algoritma), ramuan (dataset), dan artefak (produk digital)."
+    },
+    "sociomage": {
+      "title": "SOCIOMAGE (Social Magicians of Data Sorcerers)",
+      "description": "SOCIOMAGE adalah sayap sosial dan humaniora dari Data Sorcerers yang berfokus pada komunikasi, komunitas, edukasi, dan dampak sosial teknologi. Jika CODEMAGE berperan sebagai otak teknis, maka SOCIOMAGE adalah jantung sosial yang menjaga keterhubungan, makna, dan arah kemanusiaan dari teknologi yang dibangun.",
+      "mainRoles": [
+        "Mengelola komunitas dan jaringan Data Sorcerers.",
+        "Merancang komunikasi publik, konten, dan narasi Data Sorcerers.",
+        "Menyelenggarakan event, pelatihan, dan kampanye literasi AI.",
+        "Menjembatani teknologi dengan humaniora, seni, budaya, dan etika."
+      ],
+      "motto": "SOCIOMAGE ibarat penjaga roh komunitas, memastikan bahwa setiap inovasi teknologi Data Sorcerers tetap berakar pada nilai kemanusiaan, keberagaman, dan kolaborasi."
+    }
+  },
+  "benefits": [
+    "Belajar langsung dari praktisi industri AI, Data Science, dan Software Engineering.",
+    "Meningkatkan portofolio profesional melalui proyek nyata berbasis riset dan industri.",
+    "Akses mentoring eksklusif dari para ahli dan senior di bidang teknologi.",
+    "Peluang mengikuti pelatihan & workshop internal secara gratis.",
+    "Kesempatan magang atau kolaborasi proyek dengan partner industri dan akademik.",
+    "Meningkatkan keterampilan presentasi & komunikasi melalui event dan diskusi publik.",
+    "Pengalaman riset kolaboratif yang bisa dikembangkan menjadi publikasi ilmiah atau conference paper.",
+    "Rekomendasi profesional untuk karier atau beasiswa dari pimpinan dan mentor.",
+    "Kesempatan eksplorasi multidisiplin (AI, UI/UX, Software Engineering, Bioinformatics, hingga NLP).",
+    "Peluang networking dengan akademisi, praktisi industri, dan startup founder.",
+    "Akses ke event internasional yang bekerja sama dengan Data Sorcerers.",
+    "Kesempatan berkolaborasi lintas bidang dengan berbagai House (HoDS, HoSE, HoPE, dll).",
+    "Exposure media melalui publikasi kegiatan di platform resmi Data Sorcerers.",
+    "Kesempatan tampil sebagai pembicara dalam acara internal maupun eksternal.",
+    "Dukungan untuk kompetisi internasional di bidang AI, Data Science, dan teknologi.",
+    "Mengasah leadership & teamwork melalui posisi manajerial atau officer.",
+    "Berperan dalam kontribusi sosial dengan teknologi (CSR, government project, edukasi masyarakat).",
+    "Pengalaman eksklusif membangun ekosistem AI dan data di Indonesia maupun internasional.",
+    "Mewujudkan ide menjadi proyek nyata dengan dukungan tim lintas keahlian.",
+    "Ruang bereksperimen dengan teknologi baru dalam proyek internal.",
+    "Kesempatan mengembangkan open-source project yang berdampak luas.",
+    "Mendapat dukungan penuh untuk riset eksperimental & inovasi kreatif."
+  ],
+  "generalRequirements": {
+    "eligibility": "Terbuka untuk mahasiswa, profesional muda, dan umum yang berminat di bidang AI, teknologi, data, dan inovasi sosial.",
+    "location": {
+      "diy": ["Sleman", "Jogja", "Bantul", "Kulonprogo", "Gunungkidul"],
+      "jawaTengah": ["Magelang", "Surakarta", "Klaten", "Temanggung", "Kebumen", "Wonosobo", "Purworejo", "Semarang"],
+      "jawaBarat": ["Bandung", "Kab.Bandung", "Cimahi", "Sumedang", "Cirebon", "Bekasi", "Bogor"],
+      "jawaTimur": ["Surabaya", "Malang", "Sidoarjo", "Bojonegoro", "Mojokerto"]
+    },
+    "commitments": [
+      "Memiliki komitmen waktu minimal 4–6 jam per minggu untuk kegiatan riset, proyek, atau event.",
+      "Bersedia mengikuti aturan, budaya, dan nilai kolektif Data Sorcerers.",
+      "Berkomitmen aktif selama minimal 1 tahun periode keanggotaan (2025–2026).",
+      "Tidak wajib memiliki latar belakang bergabung himpunan/komunitas internal kampus"
+    ],
+    "recommendations": {
+      "codemage": "Untuk peran teknis (CODEMAGE), disarankan memiliki dasar pemrograman/data.",
+      "sociomage": "Untuk peran sosial (SOCIOMAGE), disarankan memiliki minat di bidang komunikasi, media, edukasi, atau komunitas."
+    }
+  },
+  "registrationProcess": [
+    {
+      "step": "Registrasi Online",
+      "description": "Mengisi formulir pendaftaran melalui link resmi Data Sorcerers."
+    },
+    {
+      "step": "Seleksi Administrasi",
+      "description": "Penyaringan berdasarkan motivasi, pengalaman, dan kesesuaian role."
+    },
+    {
+      "step": "Interview",
+      "description": "Wawancara singkat dan/atau tes sederhana sesuai pilihan guild (CODEMAGE atau SOCIOMAGE)."
+    },
+    {
+      "step": "Pengumuman",
+      "description": "Hasil seleksi diumumkan melalui email & kanal resmi."
+    },
+    {
+      "step": "Onboarding & Induksi",
+      "description": "Anggota baru mengikuti orientasi untuk mengenal budaya Data Sorcerers."
+    }
+  ],
+  "timeline": {
+    "pendaftaranDibuka": "21 Agustus 2025",
+    "penutupanPendaftaran": "31 Agustus 2025",
+    "seleksiInterview": "2 September 2025",
+    "pengumumanAnggotaBaru": "9 September 2025",
+    "onboardingTraining": "13 September 2025"
+  },
+  "positions": {
+    "hods": {
+      "title": "HoDS (House of Data Sorcerers)",
+      "roles": [
+        {
+          "title": "Bioinformatics",
+          "responsibilities": [
+            "Develop algorithms and software to analyze biological data, such as genomic and proteomic data.",
+            "Integrating biological data with computing technology for genetic and health research.",
+            "Collaborate with biological scientists to translate research needs into data-driven solutions."
+          ],
+          "requirements": [
+            "Have fundamental programming skills such as Python, R, or Matlab.",
+            "Experience in Bioinformatics or Biotechnology is a plus."
+          ]
+        },
+        {
+          "title": "Computer Vision",
+          "responsibilities": [
+            "Design and implement models for image and video analysis, including object detection, segmentation, and pattern recognition.",
+            "Carrying out research related to computer vision applications in various domains, such as healthcare, culture, and security.",
+            "Optimize model performance for deployment on edge devices or real-time systems."
+          ],
+          "requirements": [
+            "Have intermediate - advanced programming skills in Python.",
+            "Have good understanding in Neural Network.",
+            "Experience in Computer Vision Research or Project is a plus."
+          ]
+        },
+        {
+          "title": "Data Engineer",
+          "responsibilities": [
+            "Building an efficient data infrastructure to support large-scale data collection, storage and processing.",
+            "Designing a reliable ETL (Extract, Transform, Load) pipeline to support data analysis.",
+            "Manage data with a scalability and security approach to support community research."
+          ],
+          "requirements": [
+            "Have fundamental Data Management e.g SQl, NoSQL, Voxel, Tensor, etc",
+            "Have strong understanding in RDBMS"
+          ]
+        },
+        {
+          "title": "Data Science",
+          "responsibilities": [
+            "Explore data to gain insights and patterns with statistical and machine learning approaches.",
+            "Develop predictive models to answer specific research questions or challenges.",
+            "Create data visualizations to support data-driven decisions in the community."
+          ],
+          "requirements": [
+            "Have fundamental programming skills such as Python, R, or Matlab.",
+            "Have strong understanding in Statistics or ML.",
+            "Experience in creating a dashboard is a plus."
+          ]
+        },
+        {
+          "title": "Generative AI",
+          "responsibilities": [
+            "Develop generative models, such as GANs, VAEs, or transformers, to generate text, images, or audio.",
+            "Conduct research to create creative AI-based solutions, such as automated content creation or virtual environment simulation.",
+            "Optimize generative models for specific needs, including ethical AI."
+          ],
+          "requirements": [
+            "Have advanced programming skills such as Python.",
+            "Have good understanding of Generative Algorithm and APIs",
+            "Experience using LLMs or Fine-Tuning is a plus."
+          ]
+        },
+        {
+          "title": "Machine Learning",
+          "responsibilities": [
+            "Develop and train machine learning models for various community research needs.",
+            "Building machine learning pipelines from data preprocessing to model deployment.",
+            "Host training on the latest machine learning techniques for community members."
+          ],
+          "requirements": [
+            "Have intermediate programming skills such as Python, R, or Matlab.",
+            "Have strong understanding in Machine Learning Algorithm",
+            "Experience in Model Deployment Research or Project is a plus."
+          ]
+        },
+        {
+          "title": "Natural Language Processing",
+          "responsibilities": [
+            "Develop models for text processing, such as sentiment analysis, information extraction, and automatic translation.",
+            "Conduct research on local languages ​​to create NLP solutions that are relevant to Indonesian culture and context.",
+            "Integrate NLP with chatbots or recommendation systems for practical applications."
+          ],
+          "requirements": [
+            "Have intermediate programming skills in Python.",
+            "Have strong understanding in Corpus and NLP Algorithms.",
+            "Experience in Building a Chatbot or Minimum Sentiment Analysis is a plus."
+          ]
+        }
+      ]
+    },
+    "houseOfUIUX": {
+      "title": "House of UI/UX",
+      "roles": [
+        {
+          "title": "User Interface Designer",
+          "responsibilities": [
+            "Design intuitive and visually appealing interfaces for Data Sorcerers' platforms, tools, and research showcases.",
+            "Collaborate with engineers and researchers to translate technical projects into user-friendly designs.",
+            "Create consistent design systems, iconography, and visual branding for applications and web portals.",
+            "Ensure responsive design across desktop and mobile devices."
+          ],
+          "requirements": [
+            "Proficiency in design tools (Figma, Adobe XD, Sketch, or similar).",
+            "Understanding of design systems, typography, and color theory.",
+            "Experience in creating UI mockups, wireframes, and prototypes."
+          ]
+        },
+        {
+          "title": "User Experience Researcher",
+          "responsibilities": [
+            "Conduct user research, usability testing, and interviews to understand user needs.",
+            "Develop user journey maps and personas to inform product design.",
+            "Collaborate with UI designers and developers to ensure seamless product experiences.",
+            "Analyze feedback and behavioral data to continuously improve usability."
+          ],
+          "requirements": [
+            "Knowledge of UX research methods (usability testing, surveys, A/B testing).",
+            "Strong analytical and communication skills.",
+            "Familiarity with prototyping and usability testing tools (Maze, Optimal Workshop, Figma prototype).",
+            "Experience in human-computer interaction (HCI) or psychology-related fields is a plus."
+          ]
+        }
+      ]
+    },
+    "hose": {
+      "title": "HoSE (House of Software Engineering)",
+      "roles": [
+        {
+          "title": "Frontend Developer",
+          "responsibilities": [
+            "Build responsive and interactive user interfaces for Data Sorcerers' applications and platforms.",
+            "Collaborate with UI/UX designers to implement design systems into functional products.",
+            "Optimize applications for maximum speed, scalability, and accessibility.",
+            "Integrate frontend with backend services via APIs."
+          ],
+          "requirements": [
+            "Proficiency in HTML, CSS, JavaScript, and frameworks such as React.js, Vue.js, or Angular.",
+            "Understanding of responsive design and cross-browser compatibility.",
+            "Experience with version control (Git/GitHub).",
+            "Familiarity with UI libraries (Tailwind, Material UI, Bootstrap) is a plus."
+          ]
+        },
+        {
+          "title": "Backend Developer",
+          "responsibilities": [
+            "Design, develop, and maintain server-side logic, APIs, and database systems.",
+            "Ensure data security, integrity, and efficient storage.",
+            "Optimize system performance for large-scale data and research applications.",
+            "Collaborate with frontend developers, data engineers, and researchers to deliver end-to-end solutions."
+          ],
+          "requirements": [
+            "Proficiency in backend languages/frameworks such as Python (Django/Flask/FastAPI), Node.js, or Java (Spring).",
+            "Strong knowledge of databases (SQL and NoSQL such as PostgreSQL, MySQL, MongoDB).",
+            "Familiarity with RESTful API design and/or GraphQL.",
+            "Experience with deployment (Docker, CI/CD, or cloud services) is a plus."
+          ]
+        }
+      ]
+    },
+    "hoedl": {
+      "title": "HoEDL (House of Education & Learning)",
+      "roles": [
+        {
+          "title": "Curriculum Designer",
+          "responsibilities": [
+            "Merancang kurikulum yang relevan dengan kebutuhan teknologi, AI, dan industri modern.",
+            "Mengintegrasikan pendekatan project-based learning agar peserta dapat mengaplikasikan ilmu secara praktis.",
+            "Berkolaborasi dengan tim riset untuk menjaga konten tetap up-to-date."
+          ],
+          "requirements": [
+            "Memiliki pengalaman dalam penyusunan kurikulum pendidikan.",
+            "Pemahaman dalam instructional design dan learning outcome framework.",
+            "Kreatif dan mampu beradaptasi dengan perkembangan teknologi."
+          ]
+        },
+        {
+          "title": "Instructional Content Developer",
+          "responsibilities": [
+            "Mengembangkan modul, materi ajar, dan konten pembelajaran digital.",
+            "Membuat soal, studi kasus, dan simulasi untuk memperkuat pembelajaran.",
+            "Bekerja sama dengan Curriculum Designer untuk menyelaraskan materi."
+          ],
+          "requirements": [
+            "Mampu menulis materi teknis secara sistematis dan mudah dipahami.",
+            "Menguasai content authoring tools (misalnya Google Slides, Canva, Articulate).",
+            "Memiliki ketertarikan pada pendidikan teknologi & AI."
+          ]
+        },
+        {
+          "title": "Academic Outreach Officer",
+          "responsibilities": [
+            "Menjalin kolaborasi dengan kampus, sekolah, dan institusi pendidikan.",
+            "Menyusun program outreach untuk memperluas jangkauan Data Sorcerers Academy.",
+            "Menjadi penghubung antara akademisi dan komunitas industri."
+          ],
+          "requirements": [
+            "Memiliki jejaring dengan institusi pendidikan.",
+            "Komunikatif, persuasif, dan mampu membangun relasi jangka panjang.",
+            "Berpengalaman di bidang hubungan eksternal atau pendidikan adalah nilai plus."
+          ]
+        }
+      ]
+    },
+    "home": {
+      "title": "HoMe (House of Media)",
+      "roles": [
+        {
+          "title": "Social Media Strategist",
+          "responsibilities": [
+            "Menyusun strategi konten media sosial yang selaras dengan branding.",
+            "Menganalisis tren digital dan membuat engagement plan.",
+            "Mengelola campaign kreatif untuk membangun komunitas."
+          ],
+          "requirements": [
+            "Menguasai platform social media (Instagram, LinkedIn, X, TikTok).",
+            "Paham content marketing and social media analytics.",
+            "Kreatif dan adaptif terhadap tren digital."
+          ]
+        },
+        {
+          "title": "Graphic Designer / Illustrator",
+          "responsibilities": [
+            "Membuat desain visual untuk kebutuhan media sosial, publikasi, dan event.",
+            "Membangun visual identity yang konsisten untuk Data Sorcerers.",
+            "Berkolaborasi dengan tim konten dan video."
+          ],
+          "requirements": [
+            "Menguasai tools desain (Figma, Photoshop, Illustrator, Canva).",
+            "Memiliki portofolio desain.",
+            "Mampu membuat ilustrasi kreatif adalah nilai plus."
+          ]
+        },
+        {
+          "title": "Video Producer / Editor",
+          "responsibilities": [
+            "Membuat video dokumentasi, promosi, dan konten kreatif.",
+            "Mengedit video dengan gaya modern, ringkas, dan menarik.",
+            "Bekerja sama dengan tim desain & penulis konten."
+          ],
+          "requirements": [
+            "Menguasai software editing (Premiere Pro, After Effects, DaVinci Resolve).",
+            "Memiliki kemampuan storytelling visual.",
+            "Pengalaman membuat video kreatif untuk sosial media adalah nilai plus."
+          ]
+        },
+        {
+          "title": "Content Writer",
+          "responsibilities": [
+            "Menulis artikel, caption, dan materi konten yang engaging.",
+            "Membuat narasi kreatif untuk branding komunitas.",
+            "Mendukung tim media dengan copywriting yang tepat sasaran."
+          ],
+          "requirements": [
+            "Memiliki kemampuan menulis kreatif dan storytelling.",
+            "Pengalaman menulis untuk media sosial atau blog.",
+            "Paham SEO writing adalah nilai plus."
+          ]
+        }
+      ]
+    },
+    "hope": {
+      "title": "HoPE (House of Partnerships & External Affairs)",
+      "roles": [
+        {
+          "title": "Partnership Manager",
+          "responsibilities": [
+            "Menjalin kerjasama strategis dengan perusahaan, startup, dan organisasi.",
+            "Membuat proposal kolaborasi dan menjaga hubungan mitra.",
+            "Menciptakan peluang sponsorship atau pendanaan kolaboratif."
+          ],
+          "requirements": [
+            "Komunikatif, negosiatif, dan memiliki kemampuan networking.",
+            "Berpengalaman di bidang partnership/business development.",
+            "Kreatif dalam menciptakan skema kolaborasi."
+          ]
+        },
+        {
+          "title": "External Affairs Officer",
+          "responsibilities": [
+            "Mengelola hubungan eksternal dengan komunitas dan lembaga lain.",
+            "Menjadi perwakilan organisasi dalam forum publik.",
+            "Membantu memperkuat citra organisasi."
+          ],
+          "requirements": [
+            "Punya pengalaman di bidang public relations atau komunikasi eksternal.",
+            "Memiliki keterampilan komunikasi publik yang baik.",
+            "Mampu menulis laporan atau press release adalah nilai plus."
+          ]
+        },
+        {
+          "title": "Government / CSR Liaison",
+          "responsibilities": [
+            "Menjalin komunikasi dengan instansi pemerintah & program CSR.",
+            "Menyusun proposal kolaborasi berbasis sosial dan edukasi.",
+            "Memastikan program Data Sorcerers sejalan dengan regulasi."
+          ],
+          "requirements": [
+            "Memiliki pemahaman terkait dunia CSR & hubungan pemerintah.",
+            "Punya pengalaman dalam stakeholder engagement.",
+            "Keterampilan komunikasi formal yang baik."
+          ]
+        }
+      ]
+    },
+    "hochr": {
+      "title": "HoCHR (House of Community, HR & Growth)",
+      "roles": [
+        {
+          "title": "Talent Acquisition",
+          "responsibilities": [
+            "Mengelola proses rekrutmen anggota baru.",
+            "Menyusun sistem seleksi berbasis kompetensi.",
+            "Berkoordinasi dengan seluruh House untuk pemenuhan kebutuhan tim."
+          ],
+          "requirements": [
+            "Berpengalaman dalam rekrutmen atau HR.",
+            "Paham metode competency-based recruitment.",
+            "Komunikatif dan berorientasi pada pengembangan talenta."
+          ]
+        },
+        {
+          "title": "Learning & Growth Facilitator",
+          "responsibilities": [
+            "Merancang program pengembangan skill internal.",
+            "Memfasilitasi workshop & pelatihan anggota.",
+            "Menyusun sistem evaluasi pembelajaran."
+          ],
+          "requirements": [
+            "Pengalaman sebagai trainer/fasilitator.",
+            "Punya passion dalam pengembangan SDM.",
+            "Mampu merancang modul pelatihan."
+          ]
+        }
+      ]
+    },
+    "hoe": {
+      "title": "HoE (House of Events & Engagement)",
+      "roles": [
+        {
+          "title": "Event Manager",
+          "responsibilities": [
+            "Mengelola event Data Sorcerers (workshop, seminar, gathering).",
+            "Menyusun timeline acara & koordinasi tim.",
+            "Bertanggung jawab atas eksekusi acara dari awal hingga akhir."
+          ],
+          "requirements": [
+            "Pengalaman dalam manajemen event.",
+            "Mampu mengelola tim dan logistik acara.",
+            "Kreatif dalam membuat konsep event."
+          ]
+        },
+        {
+          "title": "Project Officer",
+          "responsibilities": [
+            "Mengelola proyek internal & eksternal Data Sorcerers.",
+            "Menyusun timeline, anggaran, dan laporan proyek.",
+            "Berkoordinasi lintas House untuk memastikan target tercapai."
+          ],
+          "requirements": [
+            "Pengalaman sebagai project coordinator/officer.",
+            "Punya kemampuan project management tools (Notion, Trello, Asana)."
+          ]
+        }
+      ]
+    }
+  }
+}

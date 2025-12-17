@@ -1,0 +1,42 @@
+<svg width="1088" height="1737" viewBox="0 0 1088 1737" fill="none" xmlns="http://www.w3.org/2000/svg">
+<foreignObject x="-19.875" y="-19.4805" width="1127.88" height="1776"><div xmlns="http://www.w3.org/1999/xhtml" style="backdrop-filter:blur(10px);clip-path:url(#bgblur_0_1979_3816_clip_path);height:100%;width:100%"></div></foreignObject><g filter="url(#filter0_n_1979_3816)" data-figma-bg-blur-radius="20">
+<path d="M8.87622 24.395C8.94469 11.189 19.6696 0.519531 32.8759 0.519531H368.607C376.658 0.519531 384.173 4.55665 388.618 11.2698L414.382 50.1814C418.827 56.8946 426.342 60.9317 434.393 60.9317L1064 60.9317C1077.25 60.9317 1088 71.6769 1088 84.9317V1712.52C1088 1725.77 1077.25 1736.52 1064 1736.52H24.1247C10.8213 1736.52 0.0561004 1725.7 0.125069 1712.4L8.87622 24.395Z" fill="url(#paint0_linear_1979_3816)" fill-opacity="0.32"/>
+<path d="M32.876 1.06641H368.606C376.474 1.06641 383.818 5.0112 388.162 11.5713L413.926 50.4834C418.472 57.3495 426.159 61.4785 434.394 61.4785H1064C1076.95 61.4785 1087.45 71.9788 1087.45 84.9316V1712.52C1087.45 1725.47 1076.95 1735.97 1064 1735.97H24.125C11.1248 1735.97 0.604729 1725.4 0.671875 1712.4L9.42285 24.3975C9.48998 11.4924 19.9707 1.06641 32.876 1.06641Z" stroke="url(#paint1_linear_1979_3816)" stroke-width="1.09346"/>
+</g>
+<defs>
+<filter id="filter0_n_1979_3816" x="-19.875" y="-19.4805" width="1127.88" height="1776" filterUnits="userSpaceOnUse" color-interpolation-filters="sRGB">
+<feFlood flood-opacity="0" result="BackgroundImageFix"/>
+<feBlend mode="normal" in="SourceGraphic" in2="BackgroundImageFix" result="shape"/>
+<feTurbulence type="fractalNoise" baseFrequency="2 2" stitchTiles="stitch" numOctaves="3" result="noise" seed="3509" />
+<feColorMatrix in="noise" type="luminanceToAlpha" result="alphaNoise" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise1">
+<feFuncA type="discrete" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="shape" in="coloredNoise1" result="noise1Clipped" />
+<feComponentTransfer in="alphaNoise" result="coloredNoise2">
+<feFuncA type="discrete" tableValues="0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 0 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 1 0 0 0 0 0 0 0 0 0 0 0 0 0 0 "/>
+</feComponentTransfer>
+<feComposite operator="in" in2="shape" in="coloredNoise2" result="noise2Clipped" />
+<feFlood flood-color="rgba(0, 0, 0, 0.25)" result="color1Flood" />
+<feComposite operator="in" in2="noise1Clipped" in="color1Flood" result="color1" />
+<feFlood flood-color="rgba(255, 255, 255, 0.25)" result="color2Flood" />
+<feComposite operator="in" in2="noise2Clipped" in="color2Flood" result="color2" />
+<feMerge result="effect1_noise_1979_3816">
+<feMergeNode in="shape" />
+<feMergeNode in="color1" />
+<feMergeNode in="color2" />
+</feMerge>
+</filter>
+<clipPath id="bgblur_0_1979_3816_clip_path" transform="translate(19.875 19.4805)"><path d="M8.87622 24.395C8.94469 11.189 19.6696 0.519531 32.8759 0.519531H368.607C376.658 0.519531 384.173 4.55665 388.618 11.2698L414.382 50.1814C418.827 56.8946 426.342 60.9317 434.393 60.9317L1064 60.9317C1077.25 60.9317 1088 71.6769 1088 84.9317V1712.52C1088 1725.77 1077.25 1736.52 1064 1736.52H24.1247C10.8213 1736.52 0.0561004 1725.7 0.125069 1712.4L8.87622 24.395Z"/>
+</clipPath><linearGradient id="paint0_linear_1979_3816" x1="544" y1="-71.5137" x2="544" y2="1736.52" gradientUnits="userSpaceOnUse">
+<stop stop-color="#B7B8C2" stop-opacity="0.44"/>
+<stop offset="1" stop-color="white" stop-opacity="0.52"/>
+</linearGradient>
+<linearGradient id="paint1_linear_1979_3816" x1="544" y1="1736.52" x2="544" y2="-71.5137" gradientUnits="userSpaceOnUse">
+<stop stop-color="#999999"/>
+<stop offset="0.25" stop-color="#B3B3B3"/>
+<stop offset="0.5" stop-color="#CCCCCC"/>
+<stop offset="1" stop-color="white"/>
+</linearGradient>
+</defs>
+</svg>

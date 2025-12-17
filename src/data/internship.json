@@ -1,0 +1,229 @@
+{
+  "hero": {
+    "title": "SORCERY INTERNSHIP",
+    "subtitle": "2025"
+  },
+  "tujuanMagang": {
+    "title": "Tujuan Magang",
+    "description": "Program magang Data Sorcerers dirancang untuk:",
+    "goals": [
+      "Memberikan pengalaman langsung dalam mengembangkan proyek berbasis data science, machine learning, dan artificial intelligence.",
+      "Mengasah kemampuan problem solving dengan pendekatan industri dan riset.",
+      "Membekali peserta dengan keterampilan teknis, komunikasi, dan kolaborasi tim."
+    ]
+  },
+  "timeline": {
+    "title": "Timeline",
+    "events": [
+      {
+        "event": "Pendaftaran",
+        "date": "15-30 September 2025"
+      },
+      {
+        "event": "Wawancara",
+        "date": "Rolling Base*"
+      },
+      {
+        "event": "Pengumuman",
+        "date": "Rolling Base*"
+      },
+      {
+        "event": "On Boarding",
+        "date": "06 Oktober 2025"
+      }
+    ]
+  },
+  "lingkupPekerjaan": {
+    "title": "Lingkup Pekerjaan",
+    "description": "Selama magang, peserta akan:",
+    "tasks": [
+      "Terlibat dalam proyek riset maupun industrial case Data Sorcerers.",
+      "Berkontribusi pada pengembangan open-source project atau internal tools.",
+      "Mendokumentasikan hasil kerja dalam bentuk laporan teknis & presentasi.",
+      "Mengikuti sesi mentoring rutin bersama praktisi AI & data."
+    ]
+  },
+  "durasiJamKerja": {
+    "title": "Durasi & Jam Kerja",
+    "duration": "Durasi: 3 - 6 bulan (disesuaikan dengan program kampus/individu).",
+    "flexibility": "Fleksibel (remote/hybrid), dengan kewajiban hadir di:",
+    "requirements": [
+      "Weekly Stand-Up Meeting (update progres).",
+      "Monthly Sharing Session (diskusi hasil dan pembelajaran)."
+    ]
+  },
+  "outputDiharapkan": {
+    "title": "Output yang Diharapkan",
+    "outputs": [
+      "Minimal 1 project deliverable (prototype, model, atau report).",
+      "Portfolio berupa GitHub repository, technical report, atau publikasi paper.",
+      "Final presentation di hadapan tim Data Sorcerers."
+    ]
+  },
+  "kualifikasiPeserta": {
+    "title": "Kualifikasi Peserta",
+    "requirements": [
+      "Mahasiswa tingkat akhir atau fresh graduate dari bidang terkait (Informatika, Statistik, Matematika, Sistem Informasi, dll).",
+      "Memiliki dasar Python & library data (NumPy, Pandas, Scikit-learn, TensorFlow/PyTorch, dll).",
+      "Mampu bekerja dalam tim dan komunikasi terbuka.",
+      "Plus poin: pengalaman di riset/kompetisi data/AI, kontribusi open-source, atau pernah mengikuti lomba (Hackathon, Gemastik, dll)."
+    ]
+  },
+  "benefitMagang": {
+    "title": "Benefit Magang",
+    "benefits": [
+      "Mentoring langsung oleh praktisi dan peneliti AI.",
+      "Sertifikasi GRATIS NVIDIA",
+      "Pengalaman riset & industri di bidang data-driven innovation.",
+      "Akses ke komunitas Data Sorcerers Network.",
+      "Sertifikat & rekomendasi LinkedIn.",
+      "Kesempatan menjadi pembicara di Data Sorcerers atau Rekanan Data Sorcerers."
+    ]
+  },
+  "catatan": {
+    "title": "Catatan!",
+    "note": "Program ini adalah Magang Tidak Berbayar (Unpaid Internship)"
+  },
+  "positions": {
+    "teknisAIData": {
+      "title": "Teknis / AI & Data",
+      "roles": [
+        {
+          "title": "Computer Vision Engineer",
+          "responsibilities": [
+            "Mengembangkan dan melatih model deteksi, segmentasi, atau klasifikasi gambar/video.",
+            "Melakukan eksperimen dengan CNN, YOLO, atau Vision Transformer.",
+            "Mengoptimalkan performa model dan membuat pipeline inferensi."
+          ]
+        },
+        {
+          "title": "AI Engineer — NLP",
+          "responsibilities": [
+            "Merancang model NLP untuk analisis teks, summarization, atau chatbot.",
+            "Mengeksplorasi dan fine-tuning LLM (HuggingFace, OpenAI API, dll).",
+            "Membuat aplikasi NLP untuk riset maupun kebutuhan industri."
+          ]
+        },
+        {
+          "title": "Data Scientist",
+          "responsibilities": [
+            "Membersihkan, menganalisis, dan memvisualisasikan dataset kompleks.",
+            "Membangun model prediktif atau klasifikasi sesuai use case.",
+            "Mengevaluasi hasil model dan menyajikan insight berbasis data."
+          ]
+        },
+        {
+          "title": "Data Analyst",
+          "responsibilities": [
+            "Mengolah data menggunakan SQL, Python, atau BI tools.",
+            "Membuat visualisasi interaktif dan dashboard informatif.",
+            "Menyusun laporan insight untuk tim internal maupun partner."
+          ]
+        },
+        {
+          "title": "Data Engineer",
+          "responsibilities": [
+            "Mendesain pipeline ETL/ELT untuk data besar atau real-time.",
+            "Mengintegrasikan sumber data ke dalam sistem penyimpanan.",
+            "Menjamin performa, keamanan, dan ketersediaan data."
+          ]
+        },
+        {
+          "title": "GenAI Developer",
+          "responsibilities": [
+            "Membangun aplikasi berbasis Generative AI (teks, gambar, audio, video).",
+            "Mengintegrasikan API/model LLM ke produk nyata.",
+            "Mengeksperimen multimodal AI untuk kebutuhan inovasi."
+          ]
+        },
+        {
+          "title": "Machine Learning Engineer",
+          "responsibilities": [
+            "Mendesain, membangun, dan mengoptimalkan pipeline machine learning (training → deployment).",
+            "Mengimplementasikan model ML/AI ke dalam sistem produksi (API, cloud, atau edge).",
+            "Meningkatkan efisiensi model melalui optimasi, monitoring, dan MLOps tools."
+          ]
+        }
+      ]
+    },
+    "desainPengalaman": {
+      "title": "Desain & Pengalaman Pengguna",
+      "roles": [
+        {
+          "title": "UI Designer",
+          "responsibilities": [
+            "Mendesain antarmuka aplikasi AI/Data yang estetis dan responsif.",
+            "Membuat design system & style guide.",
+            "Berkolaborasi dengan frontend developer untuk implementasi desain."
+          ]
+        },
+        {
+          "title": "UX Researcher",
+          "responsibilities": [
+            "Melakukan riset pengguna (survey, interview, usability testing).",
+            "Mengolah insight menjadi rekomendasi desain.",
+            "Menguji pengalaman pengguna dan mengusulkan perbaikan."
+          ]
+        }
+      ]
+    },
+    "pengembanganSoftware": {
+      "title": "Pengembangan Software",
+      "roles": [
+        {
+          "title": "Frontend Developer",
+          "responsibilities": [
+            "Membangun antarmuka aplikasi berbasis React/Next.js atau framework lain.",
+            "Mengintegrasikan frontend dengan API AI/Data.",
+            "Menjamin UI responsif dan pengalaman pengguna optimal."
+          ]
+        },
+        {
+          "title": "Backend Developer",
+          "responsibilities": [
+            "Membuat dan mengelola REST/GraphQL API untuk aplikasi.",
+            "Merancang database yang scalable & aman.",
+            "Mengoptimalkan performa server dan integrasi dengan model AI."
+          ]
+        },
+        {
+          "title": "Quality Assurance (QA)",
+          "responsibilities": [
+            "Membuat test case untuk manual & automated testing.",
+            "Menjalankan uji coba fungsionalitas dan bug fixing.",
+            "Menjamin kualitas produk sebelum rilis publik."
+          ]
+        }
+      ]
+    },
+    "kreatifKomunikasi": {
+      "title": "Kreatif & Komunikasi",
+      "roles": [
+        {
+          "title": "Video Editor",
+          "responsibilities": [
+            "Mengedit video dokumentasi, promosi, dan konten edukasi.",
+            "Membuat motion graphics & storytelling visual.",
+            "Mendukung produksi konten social media & event."
+          ]
+        },
+        {
+          "title": "Graphic Designer",
+          "responsibilities": [
+            "Mendesain poster, infografik, dan branding visual Data Sorcerers.",
+            "Mendukung konten untuk media sosial & publikasi.",
+            "Berkolaborasi dengan tim PR untuk kampanye visual."
+          ]
+        },
+        {
+          "title": "Public Relation (PR) Manager",
+          "responsibilities": [
+            "Mengelola komunikasi eksternal & media sosial organisasi.",
+            "Menyusun strategi publikasi & branding komunitas.",
+            "Menjalin relasi dengan partner, media, dan komunitas eksternal."
+          ]
+        }
+      ]
+    }
+  }
+}
